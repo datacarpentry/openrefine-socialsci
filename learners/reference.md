@@ -4,13 +4,10 @@ title: 'Glossary'
 
 ## Glossary
 
-including tab separated (`tsv`), comma separated (`csv`), Excel
-(`xls`, `xlsx`), JSON, XML, RDF as XML, Google Spreadsheets
-
 
 [csv]{#csv}
-:   A file extension indicating that a text file that has values separated by
-commas (comma-separated-values).
+:   A text format in which commas separate the fields in each row. The first
+row often contains column names. See [Importing the sample data](../episodes/02-working-with-openrefine.md#importing-the-sample-data) for a CSV example.
 
 [Clustering]{#clustering}
 :   A method for finding different groups of values that may actually be
@@ -37,8 +34,9 @@ use of wildcards to match letters, numbers, punctuation, spacing, or some
 combination.
 
 [tsv]{#tsv}
-:   A file extension indicating that a text file that has values separated by
-tabs (tab-separated-values).
+:   A text format in which tabs separate the fields in each row. In OpenRefine,
+check the separator in the import preview so that each field appears in its
+own column.
 
 [xls]{#xls}
 :   A file extension indicating that a file is a spreadsheet created by
