@@ -99,7 +99,7 @@ new project:
   `<<Start Over` (upper left).  There are also options to indicate whether the
   dataset has column headers included and whether OpenRefine should skip a
   number of rows before reading the data.
-  ![](fig/OR_01_parse_options.png){alt='Parse Options'}
+  ![](fig/OR_01_parse_options.png){alt='OpenRefine Configure Parsing Options screen showing a preview of SAFI_openrefine.csv at the top, a Parse data as list on the left with CSV / TSV / separator-based files selected, and parsing controls below for character encoding, comma separator, trimming leading and trailing whitespace, header row selection, blank row options, and Update Preview'}
 
 5. If all looks well, click `Create Project>>` (upper right).
 
@@ -324,8 +324,11 @@ and the quotes.
   `Edit Cells` > `Transform...`
 
 2. This will open up a window into which you can type a GREL expression. GREL
-  stands for General Refine Expression Language.
-  ![](fig/OR_02_Transform.png){alt='OR\_Transform'}
+  stands for General Refine Expression Language. The dialog shows a `Preview`
+  tab comparing each row's current value (left) against the transformed result
+  (right), a `History` tab for reusing earlier expressions, a `Starred` tab for
+  bookmarked expressions, and a `Help` tab listing available functions.
+  ![](fig/OR_02_Transform.png){alt='OpenRefine Custom text transform dialog for column F14_items_owned with a Language dropdown set to General Refine Expression Language (GREL), an Expression box with syntax status, Preview/History/Starred/Help tabs showing before and after value columns, On error radio buttons, a Re-transform checkbox, and OK and Cancel buttons'}
 
 3. First we will remove all of the left square brackets (`[`). In the
   Expression box type `value.replace("[", "")` and click `OK`.

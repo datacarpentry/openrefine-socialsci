@@ -37,7 +37,7 @@ quick way to clean all of your related data.
 1. In the `Undo / Redo` section, click `Extract...`, and select the steps that
   you want to apply to other datasets by clicking the check boxes.
   
-  ![](fig/history.png){alt='History'}
+  ![](fig/history.png){alt='OpenRefine Extract Operation History dialog showing a checklist of recorded transformations with Select All and Unselect All buttons on the left, the corresponding JSON operations array highlighted on the right, and a Close button at the bottom'}
 
 2. Copy the code from the right hand panel and paste it into a text editor
   (like NotePad on Windows or TextEdit on Mac). Make sure it saves as a plain
